@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <h1>Formulir Pendaftaran Siswa Baru</h1>
+    <br>
+    <form action="sumbit.php" method="post">
+
+        <p>
+            <label>Nama Lengkap :</label>
+            <br>
+            <input type="text" name="nama lengkap"/>
+        </p>
+        <p>
+            <label>NISN/NIS :</label>
+            <br>
+            <input type="text" name="nama lengkap"/> 
+        </p>
+        <P>
+            <label>Jenis kelamin :</label>
+            <br>
+            <input type="radio" name="gender" value="laki-laki">laki-laki
+            <input type="radio" name="gender" value="Perempuan">perempuan
+        </P>
+        <p>
+            <label>Tanggal Lahir :</label>
+            <br>
+            <input type="date" name="tanggal" value="tanggal lahir">
+        </p>
+
+        <p>
+            <label>Alamat :</label>
+            <br>
+            <textarea name="alamat" required></textarea>
+        </p>
+        <p>
+            <label>Nomor Telvon :</label>
+            <br>
+            <input type="number" name="nomor telvon"/>
+        </p>
+        <p>
+            <label>Email :</label>
+            <br>
+            <input type="text" name="email"/>
+        </p>
+        <p>
+            <label>Jurusan Yang Dipilih :</label>
+            <br>
+            <select id="jurusan" name="jurusan" required>
+                <option value="" disabled selected hidden></option>
+                <option value="RPL">RPL</option>
+                <option value="TKR">TKP</option>
+                <option value="TBSM">TBSM</option>
+            </select>
+        </p>
+        <p>
+            <label>Upload Foto :</label>
+            <br>
+            <input type="file" name="foto[]" accept="image/*"/>
+        </p>
+        <P>
+            <input type="submit" name="submit" value="kirim">
+            <input type="reset" name="reset"/>
+        </p>
+    </form>
+</body>
+</html>
